@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة agentx_client للغة APL
 
 مكتبة agentx_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `agentx_sdk`.
